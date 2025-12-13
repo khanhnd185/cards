@@ -2,9 +2,9 @@ Deck = Class{}
 
 function Deck:init()
   self.cards = {}
-  for i = 0,3 do
-    for j =0,12 do
-      table.insert(self.cards, Card(i*13,j,j*64+20,i*128+20))
+  for i = 0,4 do
+    for j =0,11 do
+      table.insert(self.cards, Card(i*12,j,j*CARDW+16,i*CARDH+16))
     end
   end
   self.ptr_x = 0

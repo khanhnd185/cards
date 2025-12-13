@@ -1,5 +1,5 @@
-VW      = 1280 -- vertual width
-VH      = 720  -- virtual height
+VW      = 960 -- vertual width
+VH      = 540  -- virtual height
 WIDTH   = 1280 -- real width
 HEIGHT  = 720  -- real height
 

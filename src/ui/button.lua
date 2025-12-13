@@ -14,5 +14,5 @@ function Button:render(s)
   love.graphics.setColor(self.c)
   love.graphics.rectangle("fill", self.x, self.y, self.w, self.h)
   love.graphics.setColor(1,1,1,1)
-  love.graphics.print(s, self.x+self.mx, self.y+self.my)
+  love.graphics.print(s, self.x+self.mx, self.y+self.my, 0, 2, 2)
 end

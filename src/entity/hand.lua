@@ -32,8 +32,8 @@ function Hand:eval()
   local suits = {}  -- suit -> count
   local rankList = {} -- for sorting
   for card,_ in pairs(self.cards) do
-    local rank = card % 13
-    local suit = math.floor(card / 13)
+    local rank = card % 12
+    local suit = math.floor(card / 12)
     ranks[rank] = (ranks[rank] or 0) + 1
     suits[suit] = (suits[suit] or 0) + 1
     table.insert(rankList, rank)

@@ -5,8 +5,8 @@ function Card:init(suit, rank, x, y)
   self.y      = y
   self.suit   = suit
   self.rank   = rank
-  self.card   = gCards[suit+rank+1]
-  self.back   = gCardBack['blue-1']
+  self.card   = suit+rank+1
+  self.effect = 1
   self.fold   = false
   self.select = false
   self.hand   = false
@@ -27,9 +27,9 @@ function Card:render()
     love.graphics.setColor(0.5, 0.5, 0.5, 1)
   end
   if self.fold then
-    love.graphics.draw(self.back, self.x, y)
+    love.graphics.draw(gCardEffect, gCardEffectQuads[self.effect], self.x, y)
   else
-    love.graphics.draw(self.card, self.x, y)
+    love.graphics.draw(gCardSprite, gCardSpriteQuads[self.card], self.x, y)
   end
   love.graphics.setColor(1, 1, 1, 1)
 end

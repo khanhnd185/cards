@@ -13,7 +13,7 @@ function love.load()
   })
 
   gStateStack = StateStack()
-  gStateStack:push(StartState())
+  gStateStack:push(DevModeState())
 
   love.keyboard.keysPressed = {}
 end

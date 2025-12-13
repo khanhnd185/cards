@@ -3,8 +3,6 @@ DevModeState = Class{__includes = BaseState}
 
 function DevModeState:init()
 
-  -- gSounds['pallet-town']:setLooping(true)
-  -- gSounds['pallet-town']:play()
   self.deck = Deck()
   self.base_but = Button(VW-100,10,90,50,{0.36, 0.25, 0.83})
   self.mult_but = Button(VW-200,10,90,50,{0.24, 0.71, 1.0})
